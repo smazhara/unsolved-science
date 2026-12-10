@@ -1,0 +1,272 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-10T19:06:32Z",
+  "window_hours": 48,
+  "categories": [
+    "cs.DS",
+    "cs.LO",
+    "math.CO",
+    "quant-ph",
+    "q-bio.QM",
+    "cond-mat.mtrl-sci"
+  ],
+  "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "max_candidates": 10,
+  "stats": {
+    "fetched": 100,
+    "signal_matched": 36,
+    "extracted": 25,
+    "deduplicated": 0,
+    "staged": 10
+  },
+  "candidates": [
+    {
+      "paper_id": "2612.15401",
+      "title": "Size-Ramsey for bounded-degree graphs via containers",
+      "authors": [
+        "Marcelo Campos",
+        "Gabriel Dahia",
+        "João Pedro Marciano",
+        "Guilherme O. Mota"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "This is tight up to a constant factor, and resolves a conjecture of Conlon.",
+      "implicit_invariant": "The claimed lemma, bound, conjecture, tight theorem holds universally over all boundary parameters without hidden non-degeneracy, parity, or small-n exceptions.",
+      "suggested_verifier_plugin": "math_lean",
+      "testable_edge_case_hint": "Exhaustively test small boundary instances (n = 2..12, degenerate/disconnected graphs, extreme ratios) to hunt for edge-case counterexamples or missing hypotheses, then check in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.15401",
+      "primary_category": "math.CO",
+      "published": "2026-12-09T18:11:06Z",
+      "signal_score": 0.86,
+      "matched_signals": [
+        "lemma",
+        "bound",
+        "conjecture",
+        "tight"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.3203
+    },
+    {
+      "paper_id": "2612.15452",
+      "title": "Unconditional quantum advantage at the Razborov-Smolensky frontier",
+      "authors": [
+        "Libor Caha",
+        "Xavier Coiteux-Roy"
+      ],
+      "domain": "Physical Sciences",
+      "claim_or_lemma": "The classical lower bounds in all demonstrations of that separation rely on random restrictions and switching lemmas.",
+      "implicit_invariant": "The claimed quantum lemma, bound, lower bound, approximation bound holds across non-commuting error channels, finite-size codes, and boundary stabilizer weights.",
+      "suggested_verifier_plugin": "physics_quantum",
+      "testable_edge_case_hint": "Test small qubit/code instances (n <= 16) under adversarial Pauli/correlated noise or degenerate Hamiltonians using exact statevector/GF(2) simulation.",
+      "arxiv_url": "https://arxiv.org/abs/2612.15452",
+      "primary_category": "quant-ph",
+      "published": "2026-12-09T18:45:03Z",
+      "signal_score": 0.76,
+      "matched_signals": [
+        "lemma",
+        "bound",
+        "lower bound",
+        "approximation",
+        "hardness"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2301
+    },
+    {
+      "paper_id": "2612.15250",
+      "title": "Chromatic Number of Graphs Excluding a Subdivision of a Complete Graph",
+      "authors": [
+        "Chun-Hung Liu",
+        "Jason Luo"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "It improves the $O(t^2)$ upper bound of Bollobás and Thomason and of Komlós and Szemerédi and confirms a conjecture of Fox, Lee and Sudakov.",
+      "implicit_invariant": "The claimed bound, conjecture, upper bound theorem holds universally over all boundary parameters without hidden non-degeneracy, parity, or small-n exceptions.",
+      "suggested_verifier_plugin": "math_lean",
+      "testable_edge_case_hint": "Exhaustively test small boundary instances (n = 2..12, degenerate/disconnected graphs, extreme ratios) to hunt for edge-case counterexamples or missing hypotheses, then check in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.15250",
+      "primary_category": "math.CO",
+      "published": "2026-12-09T16:27:30Z",
+      "signal_score": 0.64,
+      "matched_signals": [
+        "bound",
+        "conjecture",
+        "upper bound"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.4112
+    },
+    {
+      "paper_id": "2612.14990",
+      "title": "Approximation for Connectivity Augmentation Problems on Temporal Graphs",
+      "authors": [
+        "Yantian Ding",
+        "Kyryl Veremiov",
+        "Iyad Wehbe"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "For non-strict journeys at $T=2$, we establish an equivalence with binary-cost Group Steiner Tree, giving a randomized polynomial-time $O(\\log^3 n)$-approximation and an $Ω(\\log^{2-ε}n)$ lower bound unless $\\mathsf{NP}\\subseteq\\mathsf{BPTIME}(n^{\\mathrm{polylog}\\,n})$.",
+      "implicit_invariant": "The stated bound, lower bound, approximation, hardness guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.14990",
+      "primary_category": "cs.DS",
+      "published": "2026-12-09T13:43:32Z",
+      "signal_score": 0.6,
+      "matched_signals": [
+        "bound",
+        "lower bound",
+        "approximation",
+        "hardness"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2453
+    },
+    {
+      "paper_id": "2612.15034",
+      "title": "Collective dissipation-coherence bound in strongly driven open quantum systems",
+      "authors": [
+        "Shira Barnoy Lapid",
+        "Alexander N. Poddubny"
+      ],
+      "domain": "Physical Sciences",
+      "claim_or_lemma": "The bound is exact in the strong-driving limit and holds beyond the mean-field approximation, independent of the geometry of the ensemble, the driving phases, or the time-reversal symmetry.",
+      "implicit_invariant": "The claimed quantum bound, lower bound, exact, approximation bound holds across non-commuting error channels, finite-size codes, and boundary stabilizer weights.",
+      "suggested_verifier_plugin": "physics_quantum",
+      "testable_edge_case_hint": "Test small qubit/code instances (n <= 16) under adversarial Pauli/correlated noise or degenerate Hamiltonians using exact statevector/GF(2) simulation.",
+      "arxiv_url": "https://arxiv.org/abs/2612.15034",
+      "primary_category": "quant-ph",
+      "published": "2026-12-09T14:11:52Z",
+      "signal_score": 0.58,
+      "matched_signals": [
+        "bound",
+        "lower bound",
+        "exact",
+        "approximation"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.24
+    },
+    {
+      "paper_id": "2612.14948",
+      "title": "Robust bounds on variance products under restricted unitary control",
+      "authors": [
+        "Xiaoli Hu",
+        "Xia Zhang",
+        "Yunkun Zhu",
+        "Ming Liu"
+      ],
+      "domain": "Physical Sciences",
+      "claim_or_lemma": "Using the polar decomposition, we derive a lower bound on the maximal squared overlap in terms of its unrestricted value and the operator norm of the deviation from an optimal unitary on the range of the matrix defining the overlap.",
+      "implicit_invariant": "The claimed quantum bound, lower bound, exact, optimal bound holds across non-commuting error channels, finite-size codes, and boundary stabilizer weights.",
+      "suggested_verifier_plugin": "physics_quantum",
+      "testable_edge_case_hint": "Test small qubit/code instances (n <= 16) under adversarial Pauli/correlated noise or degenerate Hamiltonians using exact statevector/GF(2) simulation.",
+      "arxiv_url": "https://arxiv.org/abs/2612.14948",
+      "primary_category": "quant-ph",
+      "published": "2026-12-09T13:14:52Z",
+      "signal_score": 0.56,
+      "matched_signals": [
+        "bound",
+        "lower bound",
+        "exact",
+        "optimal"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.1627
+    },
+    {
+      "paper_id": "2612.15227",
+      "title": "Optimal Tournament Dilation and Sparse Oriented Spanners",
+      "authors": [
+        "Arnold Filtser",
+        "Alon Spector"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "This improves the previous upper bound of $5/3$ and matches the known lower bound, which already holds for a four-point metric space of constant doubling dimension.",
+      "implicit_invariant": "The stated bound, upper bound, lower bound, optimal guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.15227",
+      "primary_category": "cs.CG",
+      "published": "2026-12-09T16:16:24Z",
+      "signal_score": 0.52,
+      "matched_signals": [
+        "bound",
+        "upper bound",
+        "lower bound",
+        "optimal"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2965
+    },
+    {
+      "paper_id": "2612.15484",
+      "title": "Strong edge coloring of bipartite graphs with restricted Ore-degree",
+      "authors": [
+        "Eshal Adnan",
+        "Runze Wang"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "We prove the conjecture fractionally and asymptotically; the asymptotic bound has an error term $O(θ^{7/4}\\sqrt{\\logθ})$.",
+      "implicit_invariant": "The claimed bound, conjecture theorem holds universally over all boundary parameters without hidden non-degeneracy, parity, or small-n exceptions.",
+      "suggested_verifier_plugin": "math_lean",
+      "testable_edge_case_hint": "Exhaustively test small boundary instances (n = 2..12, degenerate/disconnected graphs, extreme ratios) to hunt for edge-case counterexamples or missing hypotheses, then check in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.15484",
+      "primary_category": "math.CO",
+      "published": "2026-12-09T18:57:54Z",
+      "signal_score": 0.52,
+      "matched_signals": [
+        "bound",
+        "conjecture"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2108
+    },
+    {
+      "paper_id": "2612.15013",
+      "title": "Counterexamples to Füredi's exponent conjecture",
+      "authors": [
+        "Norihide Tokushige"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "For $j\\geq2$, these pairs disprove Füredi's exponent conjecture that $m(n,k,L)=Ω_k(n^{{\\rm rk}(k,L)-1+ε})$ for some $ε=ε(k,L)>0$.",
+      "implicit_invariant": "The claimed conjecture, counterexample theorem holds universally over all boundary parameters without hidden non-degeneracy, parity, or small-n exceptions.",
+      "suggested_verifier_plugin": "math_lean",
+      "testable_edge_case_hint": "Exhaustively test small boundary instances (n = 2..12, degenerate/disconnected graphs, extreme ratios) to hunt for edge-case counterexamples or missing hypotheses, then check in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.15013",
+      "primary_category": "math.CO",
+      "published": "2026-12-09T14:01:27Z",
+      "signal_score": 0.48,
+      "matched_signals": [
+        "conjecture",
+        "counterexample"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.3563
+    },
+    {
+      "paper_id": "2612.15136",
+      "title": "Perfect Decompositions for Small-Space Parameterized Pattern Matching",
+      "authors": [
+        "Ayumi Shinohara",
+        "Ryo Yoshinaka"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "We give a deterministic algorithm that reports all parameterized occurrences of a length-$m$ pattern in a length-$n$ text in $O(πn+m)$ time and $O(1+|Π|)$ extra words after one-time initialization of parameter-indexed arrays.",
+      "implicit_invariant": "The stated bound, algorithm guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.15136",
+      "primary_category": "cs.DS",
+      "published": "2026-12-09T15:21:24Z",
+      "signal_score": 0.44,
+      "matched_signals": [
+        "bound",
+        "algorithm"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2712
+    }
+  ]
+}
